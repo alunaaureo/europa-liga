@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando a Europa | Guia Turístico</title>
+    <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- Header / Hero Section -->
+    <header class="relative h-[500px] flex items-center justify-center text-white text-center">
+        <img src="https://unsplash.com" 
+             alt="Vila Europeia" class="absolute inset-0 w-full h-full object-cover brightness-50">
+        <div class="relative z-10 px-4">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">Descubra a Europa</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto">Dos canais de Veneza às luzes de Paris, explore os destinos mais icônicos do velho continente.</p>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="max-w-7xl mx-auto py-12 px-4">
+        <h2 class="text-3xl font-bold text-gray-800 text-center mb-10">Destinos Imperdíveis</h2>
+
+        <!-- Grid de Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Card 1: Paris -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform hover:scale-105">
+                <img src="https://unsplash.com" alt="Paris" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Paris, França</h3>
+                    <p class="text-gray-600 mb-4">A Cidade Luz encanta com a Torre Eiffel, o Museu do Louvre e seus charmosos cafés em Montmartre.</p>
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Saiba mais</button>
+                </div>
+            </div>
+
+            <!-- Card 2: Roma -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform hover:scale-105">
+                <img src="https://unsplash.com" alt="Roma" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Roma, Itália</h3>
+                    <p class="text-gray-600 mb-4">Um museu a céu aberto. Explore o Coliseu, o Vaticano e a rica história do Império Romano.</p>
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Saiba mais</button>
+                </div>
+            </div>
+
+            <!-- Card 3: Santorini -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform hover:scale-105">
+                <img src="https://unsplash.com" alt="Santorini" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Santorini, Grécia</h3>
+                    <p class="text-gray-600 mb-4">Famosa por suas casas brancas com cúpulas azuis e um dos pores do sol mais bonitos do mundo.</p>
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Saiba mais</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-800 text-white py-8 text-center">
+        <p>&copy; 2024 Guia de Viagem Europa. Desenvolvido para portfólio.</p>
+    </footer>
+
+</body>
+</html>
